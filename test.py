@@ -81,5 +81,5 @@ if __name__ == "__main__":
     model.load_state_dict(checkpoint['model'])
     print("--- Model Loaded Successfully ---")
     
-    prompt = "ROMEO:"
+    prompt = ""
     print(generate_text(model, prompt, char_to_idx, idx_to_char, length=100))
